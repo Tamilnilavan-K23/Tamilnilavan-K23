@@ -14,9 +14,7 @@ My work focuses on taking ideas from **data and experimentation to deployable AI
 * 📊 Experienced in building **Machine Learning and predictive analytics solutions**
 * 🚀 Interested in **MLOps and productionizing ML models**
 * 🧩 Exploring **Agentic AI and intelligent decision-making systems**
-* 👁️ Interested in **Computer Vision and Deep Learning**
 * 🐳 Building and deploying applications using **Docker and APIs**
-* ☁️ Exploring cloud-based ML deployment and scalable systems
 * 💡 I enjoy turning complex problems into practical engineering solutions
 
  
