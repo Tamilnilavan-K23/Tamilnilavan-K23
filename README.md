@@ -19,19 +19,5 @@ My work focuses on taking ideas from **data and experimentation to deployable AI
 * ☁️ Exploring cloud-based ML deployment and scalable systems
 * 💡 I enjoy turning complex problems into practical engineering solutions
 
-# 🤝 Let's Connect
-
-I'm always interested in connecting with people working on **AI, Machine Learning, Deep Learning, MLOps, Computer Vision, and intelligent systems**.
-
-<p align="left">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
  
 </p>
-
----
-
-### ⭐ Thanks for visiting my profile!
-
-Feel free to explore my repositories, projects, and experiments.
