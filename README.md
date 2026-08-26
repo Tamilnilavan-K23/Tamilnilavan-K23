@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Tamilnilavan K
+#  Hi, I'm Tamilnilavan K
 
 ### AI/ML Engineer | Machine Learning | MLOps | Agentic AI | Computer Vision
 
@@ -8,14 +8,14 @@ My work focuses on taking ideas from **data and experimentation to deployable AI
 
 ---
 
-## 🧠 About Me
+##  About Me
 
-* 🤖 Interested in **AI/ML Engineering and Applied AI**
-* 📊 Experienced in building **Machine Learning and predictive analytics solutions**
-* 🚀 Interested in **MLOps and productionizing ML models**
-* 🧩 Exploring **Agentic AI and intelligent decision-making systems**
-* 🐳 Building and deploying applications using **Docker and APIs**
-* 💡 I enjoy turning complex problems into practical engineering solutions
+*  Interested in **AI/ML Engineering and Applied AI**
+*  Experienced in building **Machine Learning and predictive analytics solutions**
+*  Interested in **MLOps and productionizing ML models**
+*  Exploring **Agentic AI and intelligent decision-making systems**
+*  Building and deploying applications using **Docker and APIs**
+*  I enjoy turning complex problems into practical engineering solutions
 
  
 </p>
