@@ -1,21 +1,17 @@
 #  Hi, I'm Tamilnilavan K
 
-### AI/ML Engineer | Machine Learning | MLOps | Agentic AI | Computer Vision
+### Software developer
 
-I'm a **Computer Science and Business Systems engineer** passionate about building intelligent systems that solve real-world problems.
+I’m a Computer Science and Business Systems engineer passionate about building intelligent systems that solve real-world problems.
 
-My work focuses on taking ideas from **data and experimentation to deployable AI/ML applications**, with an emphasis on machine learning, deep learning, MLOps, intelligent agents, computer vision, and backend integration.
+My work focuses on transforming everyday user pain points into scalable solutions, with an emphasis on cloud infrastructure and autonomous agents.
 
----
+About Me
+Focus: Designing and architecting end-to-end systems for real-world challenges
 
-##  About Me
+Core Interests: Cloud architecture, distributed services, and Agentic AI
 
-*  Interested in **AI/ML Engineering and Applied AI**
-*  Experienced in building **Machine Learning and predictive analytics solutions**
-*  Interested in **MLOps and productionizing ML models**
-*  Exploring **Agentic AI and intelligent decision-making systems**
-*  Building and deploying applications using **Docker and APIs**
-*  I enjoy turning complex problems into practical engineering solutions
+Currently Exploring: Agentic AI workflows alongside cloud and AI security
 
- 
+Philosophy: Turning complex bottlenecks into practical, reliable engineering solutions
 </p>
