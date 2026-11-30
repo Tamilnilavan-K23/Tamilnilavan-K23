@@ -14,4 +14,12 @@ Core Interests: Cloud architecture, distributed services, and Agentic AI
 Currently Exploring: Agentic AI workflows alongside cloud and AI security
 
 Philosophy: Turning complex bottlenecks into practical, reliable engineering solutions
+
+# Live project 
+
+lenin associate - 
+
+mesh agentic system -
+
+finedge -
 </p>
