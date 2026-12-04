@@ -17,7 +17,7 @@ Philosophy: Turning complex bottlenecks into practical, reliable engineering sol
 
 # Live project 
 
-lenin associate - https://leninandassociates.com/en
+lenin associate - https://leninandassociates.com/en or https://tamilnilavan-k23.github.io/lenin-associates_public/
 
 mesh agentic system - https://meshagenticai.streamlit.app/
 
