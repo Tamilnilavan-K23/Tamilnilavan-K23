@@ -21,5 +21,7 @@ lenin associate - https://leninandassociates.com/en
 
 mesh agentic system - https://meshagenticai.streamlit.app/
 
+churn project - https://tamilnilavan-k23.github.io/Enterprise-Customer-Churn-Prediction-Pipeline-End-to-End-MLOps-Project/
+
 finedge - https://lucent-dieffenbachia-b767c0.netlify.app/
 </p>
